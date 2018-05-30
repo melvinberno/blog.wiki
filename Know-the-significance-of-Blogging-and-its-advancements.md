@@ -1,8 +1,15 @@
 If you are a person looking for reasons as to why you want to blog or just a reader who is curious to know why is it that people blog, then you have come to the right place. The reasons to [start a blog](https://www.startablog.org) can be many, and here are a few laid out for you
+
 	**Personal satisfaction**- Anything that we do in life will be fruitful only when there is inner satisfaction. Starting a blog for no other reason but to gain the satisfaction of doing something for yourself is a good enough reason. Even when doing a professional or business blogs it is important to check if you do it with at least a little bit of self-satisfaction. This gives consistency and energy to your blogs.
+
 	**Expansion**- If you are a person using blogs for professional reasons then your aim would be to expand your business or some product. Blogging can be useful to meet a new audience, get your business to be known to all and meet new people who work in the same area. This is one of the main reasons why many professional blogs are very much willing to start blogs.
+
 	**Create opportunities**- Blogging is the perfect place to find people that have similar interest as you which can help create opportunities. If you are looking to hire people who work in a similar fashion then options like reverse blogging can be useful to you. At the same time if you are looking for work then blogging can be the place for you to go.
+
 	**Spread awareness**- Blogging can be the perfect place to make people know about the happenings around the world. If you are a person that is working towards bringing awareness to a particular subject, to make people understand better and help your cause then blogging is the perfect platform for you. You may find people who work towards similar causes, attract new people towards it and even raise funds.
+
 	**Tell your story**- The most underrated part to start a blog is about how personal it can get. Blogging gives the space and freedom to people to share their story without any hesitation. This might not be as self-centered as some may think it is. It might be of solace for some people to know that there are many people in the same boat as them, some may find inspiration in another person’s story or it could be there just for the sake of entertainment.
+
 	**Making money**- Once a blog becomes successful and well known, it could be an opportunity to earn money. Making money out of blogs is one of the reasons why blogging is so famous. People who have the potential but have restrictions might find blogging very satisfactory. Stay at home wife’s who have kids and other factors to consider, young students who are preoccupied with education and other people who have a lot to say but no time to say it can choose the path of blogging not just to make their view visible but with the added advantage of earning money. 
+
 	There are few of the reasons why people who choose do blog do so.
